@@ -6,6 +6,8 @@ Before starting using this library, I strongly suggest you to take a look at the
 
 ## Start
 
+Basically, you just have to provide the OAuth token and the client as parameters to the `Spotify` class and that's it.
+
 ```php
 $spotify = new \Kerox\Spotify\Spotify($oauthToken, $client);
 $response = $spotify->me()->get();
