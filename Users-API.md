@@ -8,7 +8,7 @@ $response = $spotify->users()->get('0123456789');
 
 Return an instance of `UserResponse`
 
-## Get playlists for an user
+## Get user's playlists
 
 ```php
 $response = $spotify->users()->playlists('0123456789', [
