@@ -1,6 +1,8 @@
 # Search API
 
-## Get audio analysis for a track
+[Search API reference](https://developer.spotify.com/documentation/web-api/reference-beta/#category-search)
+
+## Search for an Item
 
 ```php
 $response = $spotify->search([
