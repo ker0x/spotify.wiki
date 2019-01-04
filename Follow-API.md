@@ -1,5 +1,7 @@
 # Follow API
 
+[Follow API reference](https://developer.spotify.com/documentation/web-api/reference/follow/)
+
 ## Check if current user follows artists or users
 
 ```php
