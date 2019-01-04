@@ -1,6 +1,6 @@
 # Albums API
 
-[Albyms API reference](https://developer.spotify.com/documentation/web-api/reference/albums/)
+[Albums API reference](https://developer.spotify.com/documentation/web-api/reference/albums/)
 
 ## Get an album
 
