@@ -1,5 +1,7 @@
 # Browse API
 
+[Browse API reference](https://developer.spotify.com/documentation/web-api/reference/browse/)
+
 ## Get a category
 
 ```php
