@@ -1,5 +1,7 @@
 # Artists API
 
+[Artists API reference](https://developer.spotify.com/documentation/web-api/reference/artists/)
+
 ## Get an artist
 
 ```php
