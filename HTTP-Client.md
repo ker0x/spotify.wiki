@@ -75,7 +75,7 @@ class Client extends HttpClient implements ClientInterface
             $response = (new Client())
                 ->setMethod($request->getMethod())
                 ->setHeaders($request->getHeaders())
-                ->setUri($request->getUri())
+                ->setUri($request->getUri()->__toString())
                 ->setRawBody($request->getBody()->getContents())
                 ->send();
 
